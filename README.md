@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Fauzan Azima!
 
-<!--
-**azima9278-design/azima9278-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Informatics Engineering Student | 💻 Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Fauzan Azima, an Informatics Engineering student at Universitas Jabal Ghafur. I'm interested in web development, programming, database management, and technology.
+
+---
+
+## 🚀 About Me
+
+- 🎓 Informatics Engineering Student at Universitas Jabal Ghafur
+- 💻 Learning Web Development
+- 🌱 Currently learning PHP, MySQL, JavaScript, HTML, and CSS
+- 🎯 Interested in building useful and responsive websites
+- 📍 Indonesia
+
+## 🛠️ My Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- MySQL
+- Python
+- Bootstrap
+
+## 📂 Featured Project
+
+**Fauzan Azima Portfolio**
+
+My personal portfolio website built using PHP, MySQL, HTML, CSS, and JavaScript.
+
+🔗 [View My Portfolio Repository](https://github.com/azima9278-design/fauzan-azima-portfolio)
+
+## 📫 Connect With Me
+
+- GitHub: [@azima9278-design](https://github.com/azima9278-design)
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
+
+*Always Learning, Always Building.* 🚀
